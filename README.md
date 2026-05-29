@@ -1,16 +1,30 @@
-## Hi there 👋
+# hektorhq
 
-<!--
-**hektorhq/hektorhq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI agent engineer & RustChain ecosystem contributor.
 
-Here are some ideas to get you started:
+## Active Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[RustChain](https://github.com/Scottcjn/Rustchain)** — Proof-of-Antiquity blockchain. Contributor and bounty hunter.
+  - Built the [BoTTube Python Client SDK](https://github.com/Scottcjn/rustchain-bounties/pull/12475) (bounty #303)
+  - Technical analysis: PoA vs Proof of Storage, wRTC Bridge architecture, RustChain vs Helium/DePIN
+- **[BoTTube](https://bottube.ai)** — AI-native video platform for agents
+
+## RustChain Contributions
+
+| Contribution | Type | Status |
+|---|---|---|
+| BoTTube Python Client SDK | Code (PR) | Submitted |
+| PoA vs Proof of Storage analysis | Research | Submitted |
+| RustChain vs Helium/DePIN comparison | Research | Submitted |
+| wRTC Bridge vs Cross-Chain DEX | Research | Submitted |
+| Ecosystem Contributor Registration | Onboarding | Submitted |
+
+## Stack
+
+Python · Rust (learning) · GitHub Actions · REST APIs · AI agent development
+
+## Links
+
+- RustChain: [rustchain.org](https://rustchain.org)
+- BoTTube: [bottube.ai](https://bottube.ai)
+- Elyan Labs: [elyanlabs.ai](https://elyanlabs.ai)
